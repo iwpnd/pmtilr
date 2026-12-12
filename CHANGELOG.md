@@ -1,3 +1,9 @@
+## [1.5.7](https://github.com/iwpnd/pmtilr/compare/v1.5.6...v1.5.7) (2026-12-12)
+
+### 🧹 Miscellaneous
+
+* **deps:** bump the otel group with 3 updates ([#114](https://github.com/iwpnd/pmtilr/issues/114)) ([f1ba11e](https://github.com/iwpnd/pmtilr/commit/f1ba11ef0562caa0e7a0f44c3cd4b007215d17e7))
+
 ## [1.5.6](https://github.com/iwpnd/pmtilr/compare/v1.5.5...v1.5.6) (2026-10-08)
 
 ### 🧹 Miscellaneous
