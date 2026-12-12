@@ -1,3 +1,9 @@
+## [1.5.8](https://github.com/iwpnd/pmtilr/compare/v1.5.7...v1.5.8) (2026-12-12)
+
+### 🧹 Miscellaneous
+
+* **deps:** bump the aws group with 3 updates ([#113](https://github.com/iwpnd/pmtilr/issues/113)) ([3dc6829](https://github.com/iwpnd/pmtilr/commit/3dc682995fd75aa8a8fbf6cad557ec9bb375a3b7))
+
 ## [1.5.7](https://github.com/iwpnd/pmtilr/compare/v1.5.6...v1.5.7) (2026-12-12)
 
 ### 🧹 Miscellaneous
