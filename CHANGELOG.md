@@ -1,3 +1,9 @@
+## [1.5.9](https://github.com/iwpnd/pmtilr/compare/v1.5.8...v1.5.9) (2026-12-12)
+
+### 🧹 Miscellaneous
+
+* **deps:** bump github.com/maypok86/otter/v2 from 2.3.0 to 2.4.0 ([#115](https://github.com/iwpnd/pmtilr/issues/115)) ([8761c77](https://github.com/iwpnd/pmtilr/commit/8761c773f7d9e2641b51945a87215d2622752924))
+
 ## [1.5.8](https://github.com/iwpnd/pmtilr/compare/v1.5.7...v1.5.8) (2026-12-12)
 
 ### 🧹 Miscellaneous
